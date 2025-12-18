@@ -1,0 +1,10 @@
+{
+  "name": "Dr. Narendra Rathore",
+  "short_name": "Dr. Rathore",
+  "description": "Official website of Dr. Narendra Rathore, Senior Oncologist in Udaipur. Expert cancer care, appointments, and health resources.",
+  "theme_color": "#0f172a",
+  "background_color": "#ffffff",
+  "display": "standalone",
+  "orientation": "portrait",
+  "requestFramePermissions": []
+}
